@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
         - name: api-gw
-          image: gcr.io/pablo-202307608:latest
+          image: gcr.io/imat-td-2026-202307608/image-api:latest
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
